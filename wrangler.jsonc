@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "vip-practicum-reveal-live",
+  "account_id": "0da28a91b99f5b342d42e041634b7a97",
+  "main": "src/index.js",
+  "compatibility_date": "2026-08-12",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vip-practicum-reveal-db",
+      "database_id": "ef78faed-bc20-41f5-83e7-b72d04587227",
+      "migrations_dir": "migrations"
+    }
+  ]
+}
